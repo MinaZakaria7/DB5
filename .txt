@@ -1,0 +1,9 @@
+DROP CONSTRAINT:
+بيحذف الـ Constraint نهائيا من الجدول ولو احتجناه تاني لازم نعمله من جديد باستخدام `ADD CONSTRAINT`
+
+DISABLE CONSTRAINT:
+بيوقف الـ Constraint مؤقتا مع الاحتفاظ بيه في Databas ونقدر نفعّله تاني باستخدام `ENABLE CONSTRAINT`
+
+When to use:
+- DROP: لما مش نكون محتاجين الـ Constraint تاني
+- DISABLE: لما نحتاج نوقفه مؤقتا، مثلا أثناء Bulk Insert
